@@ -1,5 +1,7 @@
 # SplitFlap
 
+**[Live demo](https://mertdemirbas.github.io/SplitFlap/)**
+
 [![Tests](https://github.com/mertdemirbas/SplitFlap/actions/workflows/tests.yml/badge.svg)](https://github.com/mertdemirbas/SplitFlap/actions/workflows/tests.yml)
 
 A dependency-free browser component inspired by mechanical split-flap displays. Only changed character cells animate, with staggered transitions and reduced-motion support. Includes a synthetic demo; no proprietary code or assets.
