@@ -1,5 +1,7 @@
 # SplitFlap
 
+[![Tests](https://github.com/mertdemirbas/SplitFlap/actions/workflows/tests.yml/badge.svg)](https://github.com/mertdemirbas/SplitFlap/actions/workflows/tests.yml)
+
 A dependency-free browser component inspired by mechanical split-flap displays. Only changed character cells animate, with staggered transitions and reduced-motion support. Includes a synthetic demo; no proprietary code or assets.
 
 ## Run
@@ -13,3 +15,9 @@ Run `node --test splitflap.test.mjs` (Node 20+). Tests cover pure character norm
 
 ## License
 MIT. Contributions and reproducible bug reports welcome.
+
+## Related projects
+
+- [FIDS-Simulator](https://github.com/mertdemirbas/FIDS-Simulator) — Synthetic flight information display demo.
+
+These are independent early-stage projects; the links do not imply implemented integrations.
