@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SplitFlap demo</title><link rel="stylesheet" href="./splitflap.css">
+<main><h1>SplitFlap</h1><p>Dependency-free digital split-flap animation. Change the display using the controls.</p><div id="board"></div><form id="form"><label for="message">Display text</label><input id="message" maxlength="28" value="ISTANBUL AIRPORT"><button>Update</button></form><button id="sample">Next example</button></main>
+<script type="module">
+import {SplitFlap} from './splitflap.mjs';
+const display=new SplitFlap(document.querySelector('#board'),{width:28});
+const input=document.querySelector('#message');display.setText(input.value);
+document.querySelector('#form').addEventListener('submit',e=>{e.preventDefault();display.setText(input.value)});
+const samples=['İSTANBUL HAVALİMANI','GATE OPEN','BOARDING','KALKIŞLAR'];let i=0;
+document.querySelector('#sample').onclick=()=>{input.value=samples[i++%samples.length];display.setText(input.value)};
+</script></html>
